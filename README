@@ -1,0 +1,5 @@
+======= Projeto Movie API ==========
+
+Projeto para desenvolver as capacidades de criar uma aplicação API Rest.
+
+Tecnologia: express, node.js, prisma, PostgreSQL.
